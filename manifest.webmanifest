@@ -1,0 +1,32 @@
+{
+  "name": "Dominó Clássico",
+  "short_name": "Dominó",
+  "description": "Jogo de dominó com rodadas de 5 mãos e partidas de 3 rodadas, para jogar sozinho contra a CPU ou online com amigos.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b3d2c",
+  "theme_color": "#0f4c38",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
